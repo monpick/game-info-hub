@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 파밍노트 — 비공식 팬 정보 사이트입니다. 검색 노출을 허용합니다.
+Sitemap: https://monpick.github.io/game-info-hub/sitemap.xml

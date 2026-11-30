@@ -1,0 +1,19 @@
+# 파밍노트 중계 서버 (Cloudflare Workers)
+# 배포: npm i -g wrangler && wrangler login && wrangler deploy
+# 키는 절대 이 파일이나 저장소에 쓰지 말고 `wrangler secret put`으로 넣습니다.
+
+name = "farmnote-proxy"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# 브라우저 Origin (경로 제외). 로컬 개발 시에만 http://localhost:8787 등으로 바꿔 쓰세요.
+ALLOWED_ORIGIN = "https://monpick.github.io"
+# 로스트아크 거래소 카테고리: 50000 재련 재료, 40000 각인서, 90000 생활
+LOSTARK_CATEGORY_CODES = "50000,40000,90000"
+LOSTARK_MAX_PAGES = "2"
+
+# 메이플랜드 공유 제보용 KV. `wrangler kv namespace create MAPL_KV` 결과의 id를 넣고 아래 주석을 풉니다.
+# [[kv_namespaces]]
+# binding = "MAPL_KV"
+# id = "<KV_NAMESPACE_ID>"

@@ -1,0 +1,2016 @@
+{
+  "meta": {
+    "game": "maplestory-land",
+    "label": "메이플랜드",
+    "version": "빅뱅 전(프리 빅뱅) 콘텐츠 기준",
+    "updated": "2026-11-30",
+    "priceSource": {
+      "name": "템차트(itemchart.net)",
+      "url": "https://itemchart.net",
+      "collectedAt": "2026-11-30 13:31",
+      "note": "24시간 거래 건수·시세를 1회 정적 시드로 반영했습니다. 실시간 연동이나 주기적 수집은 하지 않습니다."
+    },
+    "communitySource": {
+      "name": "메이플랜드 커뮤니티 공개 자료",
+      "note": "레벨별 사냥터·미니던전 동선과 몬스터 기본 정보를 정리했습니다. 스펙과 패치에 따라 달라질 수 있습니다."
+    },
+    "disclaimer": "비공식 팬 정보 사이트입니다. 넥슨(NEXON) 및 위젯(Wizet), 메이플랜드 운영진과 무관하며 상표는 각 권리자에게 있습니다. 시세는 참고용이고 방문자 제보로 갱신되므로 실제 거래가와 다르거나 조작된 값일 수 있습니다."
+  },
+  "items": [
+    {
+      "id": "ml-time-piece",
+      "name": "시간 조각",
+      "grade": "일반",
+      "category": "재료",
+      "price": 8979886,
+      "volume": 4920,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "루디브리엄 퀘스트·제작 재료. 24시간 거래 1위."
+    },
+    {
+      "id": "ml-chaos-scroll-60",
+      "name": "혼돈의 주문서 60%",
+      "grade": "레어",
+      "category": "주문서",
+      "price": 17493344,
+      "volume": 2902,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "고가 주문서. 보스 드랍 중심."
+    },
+    {
+      "id": "ml-power-elixir",
+      "name": "파워 엘릭서",
+      "grade": "일반",
+      "category": "소비",
+      "price": 12421,
+      "volume": 1768,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "공격력 증가 물약."
+    },
+    {
+      "id": "ml-opal-ore",
+      "name": "오팔의 원석",
+      "grade": "일반",
+      "category": "재료",
+      "price": 26488,
+      "volume": 1696,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "장신구 제작 재료."
+    },
+    {
+      "id": "ml-elixir",
+      "name": "엘릭서",
+      "grade": "일반",
+      "category": "소비",
+      "price": 6272,
+      "volume": 1493,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "HP·MP 회복 물약."
+    },
+    {
+      "id": "ml-labor-gloves",
+      "name": "노가다 목장갑",
+      "grade": "일반",
+      "category": "장비",
+      "price": 13997,
+      "volume": 925,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "초보 장갑. 거래량이 많은 저가 장비."
+    },
+    {
+      "id": "ml-ice-face-paint",
+      "name": "얼음결정 페이스페인팅",
+      "grade": "레어",
+      "category": "소비",
+      "price": 4098755,
+      "volume": 912,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "얼굴 장식 아이템."
+    },
+    {
+      "id": "ml-minagiri-drink",
+      "name": "미나기리 드링크",
+      "grade": "일반",
+      "category": "소비",
+      "price": 146976,
+      "volume": 823,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "루디브리엄 파티퀘스트 보상 계열 소비템."
+    },
+    {
+      "id": "ml-zombie-tooth",
+      "name": "좀비의 잃어버린 어금니",
+      "grade": "일반",
+      "category": "재료",
+      "price": 350,
+      "volume": 720,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "좀비버섯 드랍 재료."
+    },
+    {
+      "id": "ml-black-belt",
+      "name": "검은색 허리띠",
+      "grade": "에픽",
+      "category": "장비",
+      "price": 39989374,
+      "volume": 704,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "고가 장비. 드랍률이 낮은 것으로 알려짐."
+    },
+    {
+      "id": "ml-wild-boar-tusk",
+      "name": "와일드보어의 송곳니",
+      "grade": "일반",
+      "category": "재료",
+      "price": 1195,
+      "volume": 704,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "와일드보어 드랍 재료."
+    },
+    {
+      "id": "ml-glove-atk-60",
+      "name": "장갑 공격력 주문서 60%",
+      "grade": "레어",
+      "category": "주문서",
+      "price": 1039798,
+      "volume": 610,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "장갑 강화 주문서."
+    },
+    {
+      "id": "ml-glove-atk-10",
+      "name": "장갑 공격력 주문서 10%",
+      "grade": "레어",
+      "category": "주문서",
+      "price": 4238353,
+      "volume": 592,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "성공 확률이 낮은 대신 상승폭이 큰 주문서."
+    },
+    {
+      "id": "ml-strange-potion",
+      "name": "이상한 느낌의 약",
+      "grade": "일반",
+      "category": "소비",
+      "price": 1450,
+      "volume": 538,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "퀘스트·드랍 소비템."
+    },
+    {
+      "id": "ml-mithril-ore",
+      "name": "미스릴의 원석",
+      "grade": "일반",
+      "category": "재료",
+      "price": 3388,
+      "volume": 424,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "제작 재료."
+    },
+    {
+      "id": "ml-yeti-horn",
+      "name": "예티의 뿔",
+      "grade": "일반",
+      "category": "재료",
+      "price": 205,
+      "volume": 404,
+      "source": "템차트",
+      "asOf": "2026-11-30 13:31",
+      "note": "예티 드랍 재료."
+    },
+    {
+      "id": "ml-red-potion",
+      "name": "빨간 포션",
+      "grade": "일반",
+      "category": "소비",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "초반 회복 물약."
+    },
+    {
+      "id": "ml-blue-potion",
+      "name": "파란 포션",
+      "grade": "일반",
+      "category": "소비",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "초반 MP 회복 물약."
+    },
+    {
+      "id": "ml-mana-elixir",
+      "name": "마나 엘릭서",
+      "grade": "일반",
+      "category": "소비",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "MP 회복 물약."
+    },
+    {
+      "id": "ml-snail-shell",
+      "name": "달팽이 껍질",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "초보 사냥터 재료."
+    },
+    {
+      "id": "ml-blue-snail-shell",
+      "name": "파란 달팽이 껍질",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "초보 사냥터 재료."
+    },
+    {
+      "id": "ml-red-snail-shell",
+      "name": "빨간 달팽이 껍질",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "초보 사냥터 재료."
+    },
+    {
+      "id": "ml-slime-bubble",
+      "name": "슬라임의 거품",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "슬라임 드랍 재료."
+    },
+    {
+      "id": "ml-orange-mushroom-cap",
+      "name": "주황버섯의 갓",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "주황버섯 드랍 재료."
+    },
+    {
+      "id": "ml-stump-piece",
+      "name": "나무 조각",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "스텀프 드랍 재료."
+    },
+    {
+      "id": "ml-pig-ribbon",
+      "name": "리본돼지의 리본",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "리본돼지 드랍 재료."
+    },
+    {
+      "id": "ml-blue-mushroom-cap",
+      "name": "파란버섯의 갓",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "파란버섯 드랍 재료."
+    },
+    {
+      "id": "ml-zombie-mushroom-spore",
+      "name": "좀비버섯의 포자",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "좀비버섯 드랍 재료."
+    },
+    {
+      "id": "ml-octopus-ink",
+      "name": "옥토퍼스의 먹물",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "옥토퍼스 드랍 재료."
+    },
+    {
+      "id": "ml-street-slime-oil",
+      "name": "스트리트 슬라임의 기름",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "스트리트 슬라임 드랍 재료."
+    },
+    {
+      "id": "ml-ant-leg",
+      "name": "개미의 다리",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "개미·개미병사 드랍 재료."
+    },
+    {
+      "id": "ml-wild-boar-leather",
+      "name": "와일드보어의 가죽",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "와일드보어 드랍 재료."
+    },
+    {
+      "id": "ml-drum-bunny-drum",
+      "name": "북치는 토끼의 북",
+      "grade": "레어",
+      "category": "장비",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "북치는 토끼 드랍 장비."
+    },
+    {
+      "id": "ml-clock-spring",
+      "name": "시계 태엽",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "에오스탑 기계 몬스터 드랍 재료."
+    },
+    {
+      "id": "ml-tino-feather",
+      "name": "티노의 깃털",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "티노 드랍 재료."
+    },
+    {
+      "id": "ml-timu-horn",
+      "name": "티뮤의 뿔",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "티뮤 드랍 재료."
+    },
+    {
+      "id": "ml-luna-dust",
+      "name": "달빛 가루",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "루나 픽시 드랍 재료."
+    },
+    {
+      "id": "ml-pirate-bandana",
+      "name": "빨간코 해적단의 두건",
+      "grade": "레어",
+      "category": "장비",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "파이렛 드랍 장비."
+    },
+    {
+      "id": "ml-dual-pirate-blade",
+      "name": "쌍둥이 해적의 칼날",
+      "grade": "레어",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "쌍둥이 해적 드랍 재료."
+    },
+    {
+      "id": "ml-neo-huge-screw",
+      "name": "네오 휴즈의 나사",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "네오 휴즈 드랍 재료."
+    },
+    {
+      "id": "ml-centaur-hoof",
+      "name": "켄타우로스의 발굽",
+      "grade": "레어",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "켄타우로스 드랍 재료."
+    },
+    {
+      "id": "ml-golem-stone",
+      "name": "골렘의 돌덩이",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "스톤 골렘 드랍 재료."
+    },
+    {
+      "id": "ml-shark-fin",
+      "name": "상어의 지느러미",
+      "grade": "레어",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "상어 드랍 재료."
+    },
+    {
+      "id": "ml-newt-tail",
+      "name": "뉴트의 꼬리",
+      "grade": "에픽",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "뉴트 드랍 재료."
+    },
+    {
+      "id": "ml-memory-shard",
+      "name": "기억의 조각",
+      "grade": "에픽",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "기억의 수호자 드랍 재료."
+    },
+    {
+      "id": "ml-oblivion-ash",
+      "name": "망각의 재",
+      "grade": "에픽",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "망각의 수호자 드랍 재료."
+    },
+    {
+      "id": "ml-mush-mam-spore",
+      "name": "머쉬맘의 포자",
+      "grade": "유니크",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "머쉬맘 드랍 재료."
+    },
+    {
+      "id": "ml-king-slime-crown",
+      "name": "킹슬라임의 왕관",
+      "grade": "유니크",
+      "category": "장비",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "킹슬라임 드랍 장비."
+    },
+    {
+      "id": "ml-zakum-certificate",
+      "name": "자쿰의 증표",
+      "grade": "유니크",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "자쿰 드랍 재료."
+    },
+    {
+      "id": "ml-horntail-scale",
+      "name": "혼테일의 비늘",
+      "grade": "레전더리",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "혼테일 드랍 재료."
+    },
+    {
+      "id": "ml-dark-yeti-horn",
+      "name": "다크 예티의 뿔",
+      "grade": "레어",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "다크 예티 드랍 재료."
+    },
+    {
+      "id": "ml-yeti-pepe-fur",
+      "name": "예티와 페페의 털",
+      "grade": "일반",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "예티와 페페 드랍 재료."
+    },
+    {
+      "id": "ml-crimson-balrog-horn",
+      "name": "크림슨 발록의 뿔",
+      "grade": "유니크",
+      "category": "재료",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "크림슨 발록 드랍 재료."
+    },
+    {
+      "id": "ml-party-reward-box",
+      "name": "파티퀘스트 보상 상자",
+      "grade": "에픽",
+      "category": "기타",
+      "price": null,
+      "volume": null,
+      "source": null,
+      "asOf": null,
+      "note": "파티퀘스트 완료 보상.",
+      "acquisition": "커닝시티·루디브리엄 파티퀘스트 완료 보상"
+    }
+  ],
+  "monsters": [
+    {
+      "id": "ml-snail-green",
+      "name": "달팽이",
+      "level": 1,
+      "hp": 15,
+      "exp": 3,
+      "kind": "일반",
+      "note": "메이플 아일랜드·헤네시스 초반 몬스터.",
+      "drops": [
+        {"itemId": "ml-snail-shell", "feel": "흔함", "rate": "확률 미공개"},
+        {"itemId": "ml-red-potion", "feel": "흔함", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-snail-blue",
+      "name": "파란 달팽이",
+      "level": 2,
+      "hp": 20,
+      "exp": 5,
+      "kind": "일반",
+      "note": "초반 사냥터 몬스터.",
+      "drops": [
+        {"itemId": "ml-blue-snail-shell", "feel": "흔함", "rate": "확률 미공개"},
+        {"itemId": "ml-blue-potion", "feel": "흔함", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-snail-red",
+      "name": "빨간 달팽이",
+      "level": 3,
+      "hp": 25,
+      "exp": 6,
+      "kind": "일반",
+      "note": "초반 사냥터 몬스터.",
+      "drops": [
+        {"itemId": "ml-red-snail-shell", "feel": "흔함", "rate": "확률 미공개"},
+        {"itemId": "ml-red-potion", "feel": "흔함", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-pig",
+      "name": "돼지",
+      "level": 4,
+      "hp": 40,
+      "exp": 8,
+      "kind": "일반",
+      "note": "헤네시스 주변 초반 몬스터.",
+      "drops": [
+        {"itemId": "ml-red-potion", "feel": "보통", "rate": "확률 미공개"},
+        {"itemId": "ml-strange-potion", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-slime",
+      "name": "슬라임",
+      "level": 6,
+      "hp": 50,
+      "exp": 10,
+      "kind": "일반",
+      "note": "슬라임굴 대표 몬스터.",
+      "drops": [
+        {"itemId": "ml-slime-bubble", "feel": "흔함", "rate": "확률 미공개"},
+        {"itemId": "ml-blue-potion", "feel": "보통", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-stump",
+      "name": "스텀프",
+      "level": 5,
+      "hp": 45,
+      "exp": 9,
+      "kind": "일반",
+      "note": "유적발굴지·초반 사냥터 몬스터.",
+      "drops": [
+        {"itemId": "ml-stump-piece", "feel": "흔함", "rate": "확률 미공개"},
+        {"itemId": "ml-red-potion", "feel": "보통", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-orange-mushroom",
+      "name": "주황버섯",
+      "level": 8,
+      "hp": 120,
+      "exp": 18,
+      "kind": "일반",
+      "note": "헤네시스 사냥터·미니던전 몬스터.",
+      "drops": [
+        {"itemId": "ml-orange-mushroom-cap", "feel": "보통", "rate": "확률 미공개"},
+        {"itemId": "ml-strange-potion", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-ribbon-pig",
+      "name": "리본돼지",
+      "level": 10,
+      "hp": 150,
+      "exp": 22,
+      "kind": "일반",
+      "note": "헤네시스 사냥터 몬스터.",
+      "drops": [
+        {"itemId": "ml-pig-ribbon", "feel": "보통", "rate": "확률 미공개"},
+        {"itemId": "ml-power-elixir", "feel": "매우 드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-blue-mushroom",
+      "name": "파란버섯",
+      "level": 13,
+      "hp": 250,
+      "exp": 32,
+      "kind": "일반",
+      "note": "개미굴·버섯 미니던전 몬스터.",
+      "drops": [
+        {"itemId": "ml-blue-mushroom-cap", "feel": "보통", "rate": "확률 미공개"},
+        {"itemId": "ml-mana-elixir", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-zombie-mushroom",
+      "name": "좀비버섯",
+      "level": 17,
+      "hp": 1200,
+      "exp": 85,
+      "kind": "일반",
+      "note": "커닝시티 지하·개미굴 심층 몬스터.",
+      "drops": [
+        {"itemId": "ml-zombie-tooth", "feel": "보통", "rate": "확률 미공개"},
+        {"itemId": "ml-zombie-mushroom-spore", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-octopus",
+      "name": "옥토퍼스",
+      "level": 18,
+      "hp": 300,
+      "exp": 40,
+      "kind": "일반",
+      "note": "커닝시티 지하철 몬스터.",
+      "drops": [
+        {"itemId": "ml-octopus-ink", "feel": "보통", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-street-slime",
+      "name": "스트리트 슬라임",
+      "level": 20,
+      "hp": 600,
+      "exp": 60,
+      "kind": "일반",
+      "note": "커닝시티 지하철 몬스터.",
+      "drops": [
+        {"itemId": "ml-street-slime-oil", "feel": "보통", "rate": "확률 미공개"},
+        {"itemId": "ml-labor-gloves", "feel": "매우 드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-ant",
+      "name": "개미",
+      "level": 22,
+      "hp": 900,
+      "exp": 75,
+      "kind": "일반",
+      "note": "개미굴 1·2층 몬스터.",
+      "drops": [
+        {"itemId": "ml-ant-leg", "feel": "흔함", "rate": "확률 미공개"},
+        {"itemId": "ml-mithril-ore", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-ant-soldier",
+      "name": "개미병사",
+      "level": 24,
+      "hp": 1100,
+      "exp": 90,
+      "kind": "일반",
+      "note": "개미굴 심층 몬스터.",
+      "drops": [
+        {"itemId": "ml-ant-leg", "feel": "보통", "rate": "확률 미공개"},
+        {"itemId": "ml-opal-ore", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-wild-boar",
+      "name": "와일드보어",
+      "level": 28,
+      "hp": 1200,
+      "exp": 110,
+      "kind": "일반",
+      "note": "페리온 사냥터 대표 몬스터.",
+      "drops": [
+        {"itemId": "ml-wild-boar-tusk", "feel": "보통", "rate": "확률 미공개"},
+        {"itemId": "ml-wild-boar-leather", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-drum-bunny",
+      "name": "북치는 토끼",
+      "level": 35,
+      "hp": 2000,
+      "exp": 180,
+      "kind": "일반",
+      "note": "에오스탑 미니던전 몬스터.",
+      "drops": [
+        {"itemId": "ml-drum-bunny-drum", "feel": "드묾", "rate": "확률 미공개"},
+        {"itemId": "ml-strange-potion", "feel": "보통", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-robbo",
+      "name": "로보",
+      "level": 36,
+      "hp": 2200,
+      "exp": 190,
+      "kind": "일반",
+      "note": "에오스탑 94층 몬스터.",
+      "drops": [
+        {"itemId": "ml-clock-spring", "feel": "보통", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-tino",
+      "name": "티노",
+      "level": 38,
+      "hp": 2400,
+      "exp": 210,
+      "kind": "일반",
+      "note": "에오스탑·시간의 길 몬스터.",
+      "drops": [
+        {"itemId": "ml-tino-feather", "feel": "보통", "rate": "확률 미공개"},
+        {"itemId": "ml-time-piece", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-timu",
+      "name": "티뮤",
+      "level": 40,
+      "hp": 3000,
+      "exp": 250,
+      "kind": "일반",
+      "note": "시간의 길 몬스터.",
+      "drops": [
+        {"itemId": "ml-timu-horn", "feel": "보통", "rate": "확률 미공개"},
+        {"itemId": "ml-time-piece", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-master-clock",
+      "name": "마스터 클락",
+      "level": 42,
+      "hp": 4000,
+      "exp": 320,
+      "kind": "일반",
+      "note": "에오스탑 100층 몬스터.",
+      "drops": [
+        {"itemId": "ml-clock-spring", "feel": "보통", "rate": "확률 미공개"},
+        {"itemId": "ml-time-piece", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-luna-pixie",
+      "name": "루나 픽시",
+      "level": 45,
+      "hp": 4500,
+      "exp": 360,
+      "kind": "일반",
+      "note": "구름공원 몬스터.",
+      "drops": [
+        {"itemId": "ml-luna-dust", "feel": "보통", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-pirate",
+      "name": "파이렛",
+      "level": 50,
+      "hp": 5000,
+      "exp": 420,
+      "kind": "일반",
+      "note": "빨간코 해적단 2·3층 몬스터.",
+      "drops": [
+        {"itemId": "ml-pirate-bandana", "feel": "드묾", "rate": "확률 미공개"},
+        {"itemId": "ml-glove-atk-60", "feel": "매우 드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-mush-mam",
+      "name": "머쉬맘",
+      "level": 60,
+      "hp": 8000,
+      "exp": 900,
+      "kind": "보스",
+      "note": "머쉬맘의 굴 보스.",
+      "drops": [
+        {"itemId": "ml-mush-mam-spore", "feel": "드묾", "rate": "확률 미공개"},
+        {"itemId": "ml-power-elixir", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-dual-pirate",
+      "name": "쌍둥이 해적",
+      "level": 75,
+      "hp": 12000,
+      "exp": 1100,
+      "kind": "일반",
+      "note": "사잇길 1 몬스터.",
+      "drops": [
+        {"itemId": "ml-dual-pirate-blade", "feel": "드묾", "rate": "확률 미공개"},
+        {"itemId": "ml-glove-atk-10", "feel": "매우 드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-neo-huge",
+      "name": "네오 휴즈",
+      "level": 80,
+      "hp": 15000,
+      "exp": 1300,
+      "kind": "일반",
+      "note": "201호 몬스터.",
+      "drops": [
+        {"itemId": "ml-neo-huge-screw", "feel": "보통", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-centaur",
+      "name": "켄타우로스",
+      "level": 90,
+      "hp": 20000,
+      "exp": 1800,
+      "kind": "일반",
+      "note": "켄타우로스의 원탁 미니던전 몬스터.",
+      "drops": [
+        {"itemId": "ml-centaur-hoof", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-stone-golem",
+      "name": "스톤 골렘",
+      "level": 95,
+      "hp": 18000,
+      "exp": 1600,
+      "kind": "일반",
+      "note": "숲의 갈림길 몬스터.",
+      "drops": [
+        {"itemId": "ml-golem-stone", "feel": "보통", "rate": "확률 미공개"},
+        {"itemId": "ml-opal-ore", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-yeti",
+      "name": "예티",
+      "level": 95,
+      "hp": 22000,
+      "exp": 1900,
+      "kind": "일반",
+      "note": "엘나스·설원 계열 몬스터.",
+      "drops": [
+        {"itemId": "ml-yeti-horn", "feel": "보통", "rate": "확률 미공개"},
+        {"itemId": "ml-ice-face-paint", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-pepe",
+      "name": "페페",
+      "level": 90,
+      "hp": 18000,
+      "exp": 1500,
+      "kind": "일반",
+      "note": "설원 계열 몬스터.",
+      "drops": [
+        {"itemId": "ml-yeti-pepe-fur", "feel": "보통", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-dark-yeti",
+      "name": "다크 예티",
+      "level": 100,
+      "hp": 30000,
+      "exp": 2600,
+      "kind": "일반",
+      "note": "설원 심층 몬스터.",
+      "drops": [
+        {"itemId": "ml-dark-yeti-horn", "feel": "드묾", "rate": "확률 미공개"},
+        {"itemId": "ml-black-belt", "feel": "매우 드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-shark",
+      "name": "상어",
+      "level": 100,
+      "hp": 24000,
+      "exp": 2100,
+      "kind": "일반",
+      "note": "위험한 바다 협곡 몬스터.",
+      "drops": [
+        {"itemId": "ml-shark-fin", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-crimson-balrog",
+      "name": "크림슨 발록",
+      "level": 120,
+      "hp": 80000,
+      "exp": 7000,
+      "kind": "보스",
+      "note": "차원의 균열 계열 보스.",
+      "drops": [
+        {"itemId": "ml-crimson-balrog-horn", "feel": "드묾", "rate": "확률 미공개"},
+        {"itemId": "ml-elixir", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-newt",
+      "name": "뉴트",
+      "level": 120,
+      "hp": 45000,
+      "exp": 4200,
+      "kind": "일반",
+      "note": "뉴트 보호구역 미니던전 몬스터.",
+      "drops": [
+        {"itemId": "ml-newt-tail", "feel": "보통", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-memory-guardian",
+      "name": "기억의 수호자",
+      "level": 140,
+      "hp": 60000,
+      "exp": 6000,
+      "kind": "일반",
+      "note": "부활하는 기억 미니던전 몬스터.",
+      "drops": [
+        {"itemId": "ml-memory-shard", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-oblivion-guardian",
+      "name": "망각의 수호자",
+      "level": 170,
+      "hp": 120000,
+      "exp": 12000,
+      "kind": "일반",
+      "note": "망각의 길·기억이 닿지 않는 곳 몬스터.",
+      "drops": [
+        {"itemId": "ml-oblivion-ash", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-king-slime",
+      "name": "킹슬라임",
+      "level": 30,
+      "hp": 5000,
+      "exp": 500,
+      "kind": "보스",
+      "note": "커닝시티 파티퀘스트 보스.",
+      "drops": [
+        {"itemId": "ml-king-slime-crown", "feel": "드묾", "rate": "확률 미공개"},
+        {"itemId": "ml-elixir", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-faust",
+      "name": "파우스트",
+      "level": 35,
+      "hp": 6000,
+      "exp": 600,
+      "kind": "보스",
+      "note": "루디브리엄 파티퀘스트 보스.",
+      "drops": [
+        {"itemId": "ml-time-piece", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-dodo",
+      "name": "도도",
+      "level": 45,
+      "hp": 9000,
+      "exp": 900,
+      "kind": "보스",
+      "note": "루디브리엄 파티퀘스트 보스.",
+      "drops": [
+        {"itemId": "ml-minagiri-drink", "feel": "드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-zakum",
+      "name": "자쿰",
+      "level": 140,
+      "hp": 500000,
+      "exp": 50000,
+      "kind": "보스",
+      "note": "자쿰의 제단 보스.",
+      "drops": [
+        {"itemId": "ml-zakum-certificate", "feel": "드묾", "rate": "확률 미공개"},
+        {"itemId": "ml-chaos-scroll-60", "feel": "매우 드묾", "rate": "확률 미공개"}
+      ]
+    },
+    {
+      "id": "ml-horntail",
+      "name": "혼테일",
+      "level": 160,
+      "hp": 1000000,
+      "exp": 120000,
+      "kind": "보스",
+      "note": "혼테일의 동굴 보스.",
+      "drops": [
+        {"itemId": "ml-horntail-scale", "feel": "드묾", "rate": "확률 미공개"},
+        {"itemId": "ml-chaos-scroll-60", "feel": "매우 드묾", "rate": "확률 미공개"}
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "henesys-town",
+      "name": "헤네시스 마을",
+      "region": "헤네시스",
+      "type": "마을",
+      "levelRange": "—",
+      "miniDungeon": false,
+      "party": "—",
+      "route": "메이플 아일랜드에서 배를 타고 헤네시스로 입장",
+      "routeFrom": "메이플 아일랜드",
+      "monsters": [],
+      "note": "궁수 전직과 초반 퀘스트가 모인 마을."
+    },
+    {
+      "id": "henesys-hunt-1",
+      "name": "헤네시스 사냥터 1",
+      "region": "헤네시스",
+      "type": "사냥터",
+      "levelRange": "8~15",
+      "miniDungeon": false,
+      "party": "솔로",
+      "route": "헤네시스 마을 → 오른쪽 포탈",
+      "routeFrom": "헤네시스",
+      "monsters": ["ml-snail-green", "ml-snail-blue", "ml-snail-red", "ml-pig"],
+      "note": "달팽이 위주의 초반 사냥터."
+    },
+    {
+      "id": "slime-cave",
+      "name": "슬라임굴",
+      "region": "헤네시스",
+      "type": "사냥터",
+      "levelRange": "8~15",
+      "miniDungeon": false,
+      "party": "솔로",
+      "route": "헤네시스 마을 → 사냥터 1 → 아래쪽 포탈",
+      "routeFrom": "헤네시스",
+      "monsters": ["ml-slime", "ml-snail-blue"],
+      "note": "슬라임 사냥터."
+    },
+    {
+      "id": "kerning-town",
+      "name": "커닝시티 마을",
+      "region": "커닝시티",
+      "type": "마을",
+      "levelRange": "—",
+      "miniDungeon": false,
+      "party": "—",
+      "route": "헤네시스에서 포탈·배로 이동",
+      "routeFrom": "헤네시스",
+      "monsters": [],
+      "note": "도적 전직과 지하철 입구가 있는 마을."
+    },
+    {
+      "id": "kerning-subway",
+      "name": "추락주의 (커닝 지하철)",
+      "region": "커닝시티",
+      "type": "사냥터",
+      "levelRange": "15~25",
+      "miniDungeon": false,
+      "party": "솔로·파티",
+      "route": "커닝시티 마을 → 지하철 입구 포탈",
+      "routeFrom": "커닝시티",
+      "monsters": ["ml-street-slime", "ml-octopus"],
+      "note": "지하철 몬스터 구간."
+    },
+    {
+      "id": "ant-cave-1",
+      "name": "개미굴 1",
+      "region": "커닝시티",
+      "type": "사냥터",
+      "levelRange": "21~30",
+      "miniDungeon": false,
+      "party": "솔로",
+      "route": "커닝시티 마을 → 오른쪽 아래 포탈 → 개미굴 1",
+      "routeFrom": "커닝시티",
+      "monsters": ["ml-ant", "ml-ant-soldier"],
+      "note": "개미굴 입구 구간."
+    },
+    {
+      "id": "ant-cave-2",
+      "name": "개미굴 2",
+      "region": "커닝시티",
+      "type": "사냥터",
+      "levelRange": "21~30",
+      "miniDungeon": false,
+      "party": "솔로",
+      "route": "개미굴 1 → 아래쪽 포탈",
+      "routeFrom": "커닝시티",
+      "monsters": ["ml-ant", "ml-ant-soldier", "ml-zombie-mushroom"],
+      "note": "개미굴 심층 구간. 좀비버섯 출현."
+    },
+    {
+      "id": "mushroom-cave",
+      "name": "버섯이 자라는 굴",
+      "region": "커닝시티",
+      "type": "미니던전",
+      "levelRange": "21~30",
+      "miniDungeon": true,
+      "party": "솔로",
+      "route": "커닝시티 지하철 → 버섯이 자라는 굴 입구 포탈(개인 인스턴스)",
+      "routeFrom": "커닝시티",
+      "monsters": ["ml-orange-mushroom", "ml-blue-mushroom"],
+      "note": "1인 입장 미니던전."
+    },
+    {
+      "id": "ellinia-town",
+      "name": "엘리니아 마을",
+      "region": "엘리니아",
+      "type": "마을",
+      "levelRange": "—",
+      "miniDungeon": false,
+      "party": "—",
+      "route": "헤네시스에서 포탈로 엘리니아 입장",
+      "routeFrom": "헤네시스",
+      "monsters": [],
+      "note": "마법사 전직이 있는 숲 마을."
+    },
+    {
+      "id": "perion-town",
+      "name": "페리온 마을",
+      "region": "페리온",
+      "type": "마을",
+      "levelRange": "—",
+      "miniDungeon": false,
+      "party": "—",
+      "route": "헤네시스에서 포탈로 이동",
+      "routeFrom": "헤네시스",
+      "monsters": [],
+      "note": "전사 전직이 있는 마을."
+    },
+    {
+      "id": "wild-boar-land-2",
+      "name": "와일드보어의 땅 2",
+      "region": "페리온",
+      "type": "사냥터",
+      "levelRange": "25~35",
+      "miniDungeon": false,
+      "party": "솔로",
+      "route": "페리온 마을 → 오른쪽 포탈 → 와일드보어의 땅 2",
+      "routeFrom": "페리온",
+      "monsters": ["ml-wild-boar", "ml-ribbon-pig"],
+      "note": "와일드보어 사냥터."
+    },
+    {
+      "id": "excavation-site-3",
+      "name": "유적발굴지 3",
+      "region": "페리온",
+      "type": "사냥터",
+      "levelRange": "25~35",
+      "miniDungeon": false,
+      "party": "솔로",
+      "route": "페리온 마을 → 유적발굴지 3",
+      "routeFrom": "페리온",
+      "monsters": ["ml-stump", "ml-orange-mushroom"],
+      "note": "스텀프 위주 사냥터."
+    },
+    {
+      "id": "eos-94",
+      "name": "에오스탑 94층",
+      "region": "루디브리엄",
+      "type": "사냥터",
+      "levelRange": "30~45",
+      "miniDungeon": false,
+      "party": "솔로",
+      "route": "루디브리엄 마을 → 에오스탑 1층 → 94층 포탈",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-robbo", "ml-tino"],
+      "note": "에오스탑 중층 사냥터."
+    },
+    {
+      "id": "eos-100",
+      "name": "에오스탑 100층",
+      "region": "루디브리엄",
+      "type": "사냥터",
+      "levelRange": "30~45",
+      "miniDungeon": false,
+      "party": "솔로",
+      "route": "에오스탑 94층 → 아래 포탈",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-master-clock", "ml-timu"],
+      "note": "마스터 클락 구간."
+    },
+    {
+      "id": "drum-bunny-hideout",
+      "name": "북치는 토끼의 은신처",
+      "region": "루디브리엄",
+      "type": "미니던전",
+      "levelRange": "30~45",
+      "miniDungeon": true,
+      "party": "솔로",
+      "route": "에오스탑 100층 → 미니던전 포탈(개인 인스턴스)",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-drum-bunny"],
+      "note": "1인 입장 미니던전."
+    },
+    {
+      "id": "ludibrium-town",
+      "name": "루디브리엄 마을",
+      "region": "루디브리엄",
+      "type": "마을",
+      "levelRange": "—",
+      "miniDungeon": false,
+      "party": "—",
+      "route": "에오스탑을 통해 루디브리엄 마을 입장",
+      "routeFrom": "에오스탑",
+      "monsters": [],
+      "note": "시계탑과 파티퀘스트가 모인 마을."
+    },
+    {
+      "id": "time-road-1",
+      "name": "시간의 길 1",
+      "region": "루디브리엄",
+      "type": "사냥터",
+      "levelRange": "40~52",
+      "miniDungeon": false,
+      "party": "솔로",
+      "route": "루디브리엄 마을 → 시계탑 → 시간의 길 1",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-tino", "ml-timu"],
+      "note": "시간의 길 입구 구간."
+    },
+    {
+      "id": "time-road-4",
+      "name": "시간의 길 4",
+      "region": "루디브리엄",
+      "type": "사냥터",
+      "levelRange": "40~52",
+      "miniDungeon": false,
+      "party": "솔로",
+      "route": "시간의 길 1 → 시간의 길 4",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-timu", "ml-tino"],
+      "note": "시간의 길 심층 구간."
+    },
+    {
+      "id": "cloud-park",
+      "name": "구름공원",
+      "region": "루디브리엄",
+      "type": "사냥터",
+      "levelRange": "40~52",
+      "miniDungeon": false,
+      "party": "솔로",
+      "route": "루디브리엄 마을 → 구름공원",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-luna-pixie"],
+      "note": "루나 픽시 사냥터."
+    },
+    {
+      "id": "misty-forest",
+      "name": "독안개의 숲",
+      "region": "루디브리엄",
+      "type": "파티퀘스트",
+      "levelRange": "45~70",
+      "miniDungeon": false,
+      "party": "파티",
+      "route": "루디브리엄 마을 → 독안개의 숲 파티퀘스트 입구",
+      "routeFrom": "루디브리엄",
+      "monsters": [],
+      "note": "파티퀘스트 입장 맵. 몬스터 없음."
+    },
+    {
+      "id": "red-nose-pirate-2",
+      "name": "빨간코 해적단 2",
+      "region": "루디브리엄",
+      "type": "사냥터",
+      "levelRange": "45~70",
+      "miniDungeon": false,
+      "party": "솔로·파티",
+      "route": "루디브리엄 마을 → 빨간코 해적단 2",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-pirate"],
+      "note": "해적단 사냥터."
+    },
+    {
+      "id": "red-nose-pirate-3",
+      "name": "빨간코 해적단 3",
+      "region": "루디브리엄",
+      "type": "사냥터",
+      "levelRange": "45~70",
+      "miniDungeon": false,
+      "party": "솔로·파티",
+      "route": "빨간코 해적단 2 → 3층 포탈",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-pirate"],
+      "note": "해적단 심층 사냥터."
+    },
+    {
+      "id": "saet-gil-1",
+      "name": "사잇길 1",
+      "region": "루디브리엄",
+      "type": "사냥터",
+      "levelRange": "70~90",
+      "miniDungeon": false,
+      "party": "솔로·파티",
+      "route": "루디브리엄 마을 → 사잇길 1",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-dual-pirate"],
+      "note": "쌍둥이 해적 구간."
+    },
+    {
+      "id": "room-201",
+      "name": "201호",
+      "region": "루디브리엄",
+      "type": "사냥터",
+      "levelRange": "70~90",
+      "miniDungeon": false,
+      "party": "솔로·파티",
+      "route": "사잇길 1 → 201호 포탈",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-neo-huge"],
+      "note": "네오 휴즈 구간."
+    },
+    {
+      "id": "centaur-round-table",
+      "name": "켄타우로스의 원탁",
+      "region": "루디브리엄",
+      "type": "미니던전",
+      "levelRange": "82~110",
+      "miniDungeon": true,
+      "party": "솔로",
+      "route": "루디브리엄 마을 → 켄타우로스의 원탁 미니던전 입구(개인 인스턴스)",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-centaur"],
+      "note": "1인 입장 미니던전."
+    },
+    {
+      "id": "forest-fork",
+      "name": "숲의 갈림길",
+      "region": "루디브리엄",
+      "type": "사냥터",
+      "levelRange": "82~110",
+      "miniDungeon": false,
+      "party": "솔로·파티",
+      "route": "루디브리엄 마을 → 숲의 갈림길",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-stone-golem", "ml-centaur"],
+      "note": "스톤 골렘 구간."
+    },
+    {
+      "id": "dangerous-sea-canyon-2",
+      "name": "위험한 바다 협곡 2",
+      "region": "루디브리엄",
+      "type": "사냥터",
+      "levelRange": "82~110",
+      "miniDungeon": false,
+      "party": "솔로",
+      "route": "루디브리엄 마을 → 위험한 바다 협곡 2",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-shark"],
+      "note": "상어 사냥터."
+    },
+    {
+      "id": "revived-memory",
+      "name": "부활하는 기억",
+      "region": "루디브리엄",
+      "type": "미니던전",
+      "levelRange": "105~160",
+      "miniDungeon": true,
+      "party": "솔로",
+      "route": "루디브리엄 마을 → 부활하는 기억 미니던전 입구(개인 인스턴스)",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-memory-guardian"],
+      "note": "1인 입장 미니던전."
+    },
+    {
+      "id": "newt-reserve",
+      "name": "뉴트 보호구역",
+      "region": "루디브리엄",
+      "type": "미니던전",
+      "levelRange": "105~160",
+      "miniDungeon": true,
+      "party": "솔로",
+      "route": "루디브리엄 마을 → 뉴트 보호구역 미니던전 입구(개인 인스턴스)",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-newt"],
+      "note": "1인 입장 미니던전."
+    },
+    {
+      "id": "road-of-oblivion-4",
+      "name": "망각의 길 4",
+      "region": "루디브리엄",
+      "type": "사냥터",
+      "levelRange": "160~200",
+      "miniDungeon": false,
+      "party": "솔로·파티",
+      "route": "루디브리엄 마을 → 망각의 길 4",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-oblivion-guardian"],
+      "note": "고레벨 사냥터."
+    },
+    {
+      "id": "road-of-oblivion-5",
+      "name": "망각의 길 5",
+      "region": "루디브리엄",
+      "type": "사냥터",
+      "levelRange": "160~200",
+      "miniDungeon": false,
+      "party": "솔로·파티",
+      "route": "망각의 길 4 → 망각의 길 5",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-oblivion-guardian"],
+      "note": "고레벨 사냥터."
+    },
+    {
+      "id": "unreachable-memory",
+      "name": "기억이 닿지 않는 곳",
+      "region": "루디브리엄",
+      "type": "미니던전",
+      "levelRange": "160~200",
+      "miniDungeon": true,
+      "party": "솔로",
+      "route": "망각의 길 5 → 기억이 닿지 않는 곳 미니던전 입구(개인 인스턴스)",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-oblivion-guardian"],
+      "note": "1인 입장 미니던전."
+    },
+    {
+      "id": "elnath-town",
+      "name": "엘나스 마을",
+      "region": "엘나스",
+      "type": "마을",
+      "levelRange": "—",
+      "miniDungeon": false,
+      "party": "—",
+      "route": "오르비스에서 배로 엘나스 입장",
+      "routeFrom": "오르비스",
+      "monsters": [],
+      "note": "설원 지역 관문 마을."
+    },
+    {
+      "id": "snowy-hill",
+      "name": "설원 언덕",
+      "region": "엘나스",
+      "type": "사냥터",
+      "levelRange": "90~110",
+      "miniDungeon": false,
+      "party": "솔로·파티",
+      "route": "엘나스 마을 → 설원 언덕",
+      "routeFrom": "엘나스",
+      "monsters": ["ml-yeti", "ml-pepe"],
+      "note": "예티·페페 사냥터."
+    },
+    {
+      "id": "dark-yeti-cave",
+      "name": "다크 예티의 동굴",
+      "region": "엘나스",
+      "type": "사냥터",
+      "levelRange": "100~120",
+      "miniDungeon": false,
+      "party": "솔로·파티",
+      "route": "설원 언덕 → 다크 예티의 동굴",
+      "routeFrom": "엘나스",
+      "monsters": ["ml-dark-yeti"],
+      "note": "다크 예티 사냥터."
+    },
+    {
+      "id": "dimension-crack",
+      "name": "차원의 균열",
+      "region": "루디브리엄",
+      "type": "보스",
+      "levelRange": "120~160",
+      "miniDungeon": false,
+      "party": "파티",
+      "route": "루디브리엄 마을 → 차원의 균열",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-crimson-balrog"],
+      "note": "크림슨 발록 출현 맵."
+    },
+    {
+      "id": "leafre-town",
+      "name": "리프레 마을",
+      "region": "리프레",
+      "type": "마을",
+      "levelRange": "—",
+      "miniDungeon": false,
+      "party": "—",
+      "route": "엘나스에서 비행선으로 리프레 입장",
+      "routeFrom": "엘나스",
+      "monsters": [],
+      "note": "혼테일 레이드 관문 마을."
+    },
+    {
+      "id": "mush-mam-cave",
+      "name": "머쉬맘의 굴",
+      "region": "헤네시스",
+      "type": "보스",
+      "levelRange": "55~70",
+      "miniDungeon": false,
+      "party": "파티",
+      "route": "헤네시스 마을 → 머쉬맘의 굴 입구",
+      "routeFrom": "헤네시스",
+      "monsters": ["ml-mush-mam"],
+      "note": "머쉬맘 보스 맵."
+    },
+    {
+      "id": "kerning-pq",
+      "name": "커닝시티 파티퀘스트",
+      "region": "커닝시티",
+      "type": "파티퀘스트",
+      "levelRange": "20~30",
+      "miniDungeon": false,
+      "party": "파티",
+      "route": "커닝시티 마을 → 파티퀘스트 입구",
+      "routeFrom": "커닝시티",
+      "monsters": ["ml-king-slime"],
+      "note": "킹슬라임 보스가 나오는 파티퀘스트."
+    },
+    {
+      "id": "ludi-pq",
+      "name": "루디브리엄 파티퀘스트",
+      "region": "루디브리엄",
+      "type": "파티퀘스트",
+      "levelRange": "40~50",
+      "miniDungeon": false,
+      "party": "파티",
+      "route": "루디브리엄 마을 → 파티퀘스트 입구",
+      "routeFrom": "루디브리엄",
+      "monsters": ["ml-faust", "ml-dodo"],
+      "note": "파우스트·도도가 나오는 파티퀘스트."
+    },
+    {
+      "id": "zakum-altar",
+      "name": "자쿰의 제단",
+      "region": "엘나스",
+      "type": "보스",
+      "levelRange": "140~200",
+      "miniDungeon": false,
+      "party": "파티",
+      "route": "엘나스 마을 → 사막 → 자쿰의 제단",
+      "routeFrom": "엘나스",
+      "monsters": ["ml-zakum"],
+      "note": "자쿰 레이드 맵."
+    },
+    {
+      "id": "horntail-cave",
+      "name": "혼테일의 동굴",
+      "region": "리프레",
+      "type": "보스",
+      "levelRange": "160~200",
+      "miniDungeon": false,
+      "party": "파티",
+      "route": "리프레 마을 → 혼테일의 동굴",
+      "routeFrom": "리프레",
+      "monsters": ["ml-horntail"],
+      "note": "혼테일 레이드 맵."
+    }
+  ],
+  "npcs": [
+    {
+      "id": "npc-henesys-maya",
+      "name": "마야",
+      "role": "퀘스트",
+      "mapId": "henesys-town",
+      "services": ["초반 퀘스트", "버섯 관련 퀘스트"],
+      "note": "헤네시스 퀘스트 안내."
+    },
+    {
+      "id": "npc-henesys-helena",
+      "name": "헬레나",
+      "role": "전직",
+      "mapId": "henesys-town",
+      "services": ["궁수 전직", "스킬 안내"],
+      "note": "궁수 직업 전직 담당."
+    },
+    {
+      "id": "npc-henesys-shop",
+      "name": "상점 아저씨",
+      "role": "상점",
+      "mapId": "henesys-town",
+      "services": ["회복 물약", "화살", "잡화"],
+      "note": "헤네시스 잡화 상점."
+    },
+    {
+      "id": "npc-henesys-storage",
+      "name": "창고지기",
+      "role": "창고",
+      "mapId": "henesys-town",
+      "services": ["창고 이용"],
+      "note": "헤네시스 창고."
+    },
+    {
+      "id": "npc-henesys-cassandra",
+      "name": "카산드라",
+      "role": "이벤트·이동",
+      "mapId": "henesys-town",
+      "services": ["이벤트 안내", "마을 이동"],
+      "note": "이벤트·이동 안내 NPC."
+    },
+    {
+      "id": "npc-kerning-darklord",
+      "name": "다크로드",
+      "role": "전직",
+      "mapId": "kerning-town",
+      "services": ["도적 전직", "스킬 안내"],
+      "note": "도적 직업 전직 담당."
+    },
+    {
+      "id": "npc-kerning-shop",
+      "name": "잡화 상인",
+      "role": "상점",
+      "mapId": "kerning-town",
+      "services": ["회복 물약", "표창", "잡화"],
+      "note": "커닝시티 잡화 상점."
+    },
+    {
+      "id": "npc-kerning-storage",
+      "name": "창고지기",
+      "role": "창고",
+      "mapId": "kerning-town",
+      "services": ["창고 이용"],
+      "note": "커닝시티 창고."
+    },
+    {
+      "id": "npc-ellinia-grave",
+      "name": "그레이브",
+      "role": "전직",
+      "mapId": "ellinia-town",
+      "services": ["마법사 전직", "스킬 안내"],
+      "note": "마법사 직업 전직 담당."
+    },
+    {
+      "id": "npc-ellinia-shop",
+      "name": "잡화 상인",
+      "role": "상점",
+      "mapId": "ellinia-town",
+      "services": ["회복 물약", "마나 물약", "잡화"],
+      "note": "엘리니아 잡화 상점."
+    },
+    {
+      "id": "npc-ellinia-storage",
+      "name": "창고지기",
+      "role": "창고",
+      "mapId": "ellinia-town",
+      "services": ["창고 이용"],
+      "note": "엘리니아 창고."
+    },
+    {
+      "id": "npc-perion-jod",
+      "name": "조드",
+      "role": "전직",
+      "mapId": "perion-town",
+      "services": ["전사 전직", "스킬 안내"],
+      "note": "전사 직업 전직 담당."
+    },
+    {
+      "id": "npc-perion-shop",
+      "name": "잡화 상인",
+      "role": "상점",
+      "mapId": "perion-town",
+      "services": ["회복 물약", "잡화"],
+      "note": "페리온 잡화 상점."
+    },
+    {
+      "id": "npc-perion-storage",
+      "name": "창고지기",
+      "role": "창고",
+      "mapId": "perion-town",
+      "services": ["창고 이용"],
+      "note": "페리온 창고."
+    },
+    {
+      "id": "npc-ellinia-town-guide",
+      "name": "엘리니아 안내원",
+      "role": "이동",
+      "mapId": "ellinia-town",
+      "services": ["엘리니아 숲 이동 안내"],
+      "note": "엘리니아 지역 이동 안내."
+    },
+    {
+      "id": "npc-ludi-shop",
+      "name": "잡화 상인",
+      "role": "상점",
+      "mapId": "ludibrium-town",
+      "services": ["회복 물약", "잡화"],
+      "note": "루디브리엄 잡화 상점."
+    },
+    {
+      "id": "npc-ludi-storage",
+      "name": "창고지기",
+      "role": "창고",
+      "mapId": "ludibrium-town",
+      "services": ["창고 이용"],
+      "note": "루디브리엄 창고."
+    },
+    {
+      "id": "npc-ludi-eos-guide",
+      "name": "에오스탑 안내원",
+      "role": "이동",
+      "mapId": "ludibrium-town",
+      "services": ["에오스탑 층 이동 안내"],
+      "note": "에오스탑 입구 안내."
+    },
+    {
+      "id": "npc-eos94-guide",
+      "name": "에오스탑 안내원",
+      "role": "이동",
+      "mapId": "eos-94",
+      "services": ["94층·100층 이동 안내"],
+      "note": "에오스탑 중층 안내."
+    },
+    {
+      "id": "npc-slime-guide",
+      "name": "슬라임굴 안내원",
+      "role": "이동",
+      "mapId": "slime-cave",
+      "services": ["슬라임굴 입구 안내"],
+      "note": "사냥터 입구 안내."
+    },
+    {
+      "id": "npc-mush-cave-guide",
+      "name": "미니던전 관리인",
+      "role": "미니던전",
+      "mapId": "mushroom-cave",
+      "services": ["미니던전 입장", "퇴장 안내"],
+      "note": "1인 인스턴스 입장 관리."
+    },
+    {
+      "id": "npc-drum-guide",
+      "name": "미니던전 관리인",
+      "role": "미니던전",
+      "mapId": "drum-bunny-hideout",
+      "services": ["미니던전 입장", "퇴장 안내"],
+      "note": "1인 인스턴스 입장 관리."
+    },
+    {
+      "id": "npc-centaur-guide",
+      "name": "미니던전 관리인",
+      "role": "미니던전",
+      "mapId": "centaur-round-table",
+      "services": ["미니던전 입장", "퇴장 안내"],
+      "note": "1인 인스턴스 입장 관리."
+    },
+    {
+      "id": "npc-memory-guide",
+      "name": "미니던전 관리인",
+      "role": "미니던전",
+      "mapId": "revived-memory",
+      "services": ["미니던전 입장", "퇴장 안내"],
+      "note": "1인 인스턴스 입장 관리."
+    },
+    {
+      "id": "npc-newt-guide",
+      "name": "미니던전 관리인",
+      "role": "미니던전",
+      "mapId": "newt-reserve",
+      "services": ["미니던전 입장", "퇴장 안내"],
+      "note": "1인 인스턴스 입장 관리."
+    },
+    {
+      "id": "npc-oblivion-guide",
+      "name": "미니던전 관리인",
+      "role": "미니던전",
+      "mapId": "unreachable-memory",
+      "services": ["미니던전 입장", "퇴장 안내"],
+      "note": "1인 인스턴스 입장 관리."
+    },
+    {
+      "id": "npc-mist-guide",
+      "name": "파티퀘스트 안내원",
+      "role": "파티퀘스트",
+      "mapId": "misty-forest",
+      "services": ["파티퀘스트 입장"],
+      "note": "독안개의 숲 파티퀘스트 안내."
+    },
+    {
+      "id": "npc-kerningpq-guide",
+      "name": "파티퀘스트 안내원",
+      "role": "파티퀘스트",
+      "mapId": "kerning-pq",
+      "services": ["파티퀘스트 입장"],
+      "note": "커닝시티 파티퀘스트 안내."
+    },
+    {
+      "id": "npc-ludipq-guide",
+      "name": "파티퀘스트 안내원",
+      "role": "파티퀘스트",
+      "mapId": "ludi-pq",
+      "services": ["파티퀘스트 입장"],
+      "note": "루디브리엄 파티퀘스트 안내."
+    },
+    {
+      "id": "npc-elnath-shop",
+      "name": "잡화 상인",
+      "role": "상점",
+      "mapId": "elnath-town",
+      "services": ["회복 물약", "방한 장비", "잡화"],
+      "note": "엘나스 잡화 상점."
+    },
+    {
+      "id": "npc-elnath-storage",
+      "name": "창고지기",
+      "role": "창고",
+      "mapId": "elnath-town",
+      "services": ["창고 이용"],
+      "note": "엘나스 창고."
+    },
+    {
+      "id": "npc-leafre-shop",
+      "name": "잡화 상인",
+      "role": "상점",
+      "mapId": "leafre-town",
+      "services": ["회복 물약", "잡화"],
+      "note": "리프레 잡화 상점."
+    },
+    {
+      "id": "npc-zakum-guide",
+      "name": "자쿰 제단 안내원",
+      "role": "보스 입장",
+      "mapId": "zakum-altar",
+      "services": ["자쿰 입장 안내"],
+      "note": "자쿰 레이드 입장 안내."
+    },
+    {
+      "id": "npc-horntail-guide",
+      "name": "혼테일 동굴 안내원",
+      "role": "보스 입장",
+      "mapId": "horntail-cave",
+      "services": ["혼테일 입장 안내"],
+      "note": "혼테일 레이드 입장 안내."
+    }
+  ],
+  "levelGuides": [
+    {
+      "min": 8,
+      "max": 15,
+      "mapIds": ["henesys-hunt-1", "slime-cave"],
+      "note": "달팽이·슬라임으로 기본기를 익히는 구간."
+    },
+    {
+      "min": 15,
+      "max": 25,
+      "mapIds": ["kerning-subway"],
+      "note": "커닝 지하철에서 옥토퍼스·스트리트 슬라임을 사냥."
+    },
+    {
+      "min": 21,
+      "max": 30,
+      "mapIds": ["ant-cave-1", "ant-cave-2", "mushroom-cave"],
+      "note": "개미굴과 버섯 미니던전을 오가는 구간."
+    },
+    {
+      "min": 25,
+      "max": 35,
+      "mapIds": ["wild-boar-land-2", "excavation-site-3"],
+      "note": "페리온 사냥터에서 와일드보어·스텀프 사냥."
+    },
+    {
+      "min": 30,
+      "max": 45,
+      "mapIds": ["eos-94", "eos-100", "drum-bunny-hideout"],
+      "note": "에오스탑 94·100층과 북치는 토끼 미니던전."
+    },
+    {
+      "min": 40,
+      "max": 52,
+      "mapIds": ["time-road-1", "time-road-4", "cloud-park"],
+      "note": "시간의 길과 구름공원 구간."
+    },
+    {
+      "min": 45,
+      "max": 70,
+      "mapIds": ["misty-forest", "red-nose-pirate-2", "red-nose-pirate-3"],
+      "note": "독안개 파티퀘스트와 빨간코 해적단 사냥."
+    },
+    {
+      "min": 70,
+      "max": 90,
+      "mapIds": ["saet-gil-1", "room-201"],
+      "note": "사잇길·201호에서 쌍둥이 해적과 네오 휴즈 사냥."
+    },
+    {
+      "min": 82,
+      "max": 110,
+      "mapIds": ["centaur-round-table", "forest-fork", "dangerous-sea-canyon-2"],
+      "note": "켄타우로스 미니던전과 숲의 갈림길·바다 협곡."
+    },
+    {
+      "min": 105,
+      "max": 160,
+      "mapIds": ["revived-memory", "newt-reserve"],
+      "note": "부활하는 기억·뉴트 보호구역 미니던전."
+    },
+    {
+      "min": 160,
+      "max": 200,
+      "mapIds": ["road-of-oblivion-4", "road-of-oblivion-5", "unreachable-memory"],
+      "note": "망각의 길과 기억이 닿지 않는 곳."
+    }
+  ]
+}
