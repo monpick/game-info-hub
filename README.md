@@ -263,13 +263,14 @@ wrangler deploy
 
 ## 7. 배포
 
-기본 주소는 **`https://monpick.github.io/salary-benefit-calculator/game-info/`** 를 가정합니다.
+기본 주소는 **`https://monpick.github.io/game-info-hub/`** 입니다. (2026-11-30 배포 완료 — 저장소 `monpick/game-info-hub`, GitHub Pages 소스 브랜치 `gh-pages`)
 
-1. `game-info/` 폴더를 `salary-benefit-calculator` 저장소 루트의 `game-info/`에 둡니다.
-2. GitHub Pages를 켭니다.
+1. 저장소 루트에 `index.html`, `og-cover.png`, `data/`, `proxy/`, `robots.txt`, `sitemap.xml`, `README.md`를 둡니다.
+   - `tools/`, `verify/`, `preview-*.png`는 배포본에 넣지 않습니다(개발·검증용).
+2. `main`에 커밋한 뒤 `git push origin main:gh-pages`로 배포합니다.
 3. 저장소 이름·경로가 다르면 다음을 같은 주소로 바꿉니다.
    - `index.html`: `canonical`, `og:url`, `og:image`, `twitter:image`, JSON-LD `url`
-   - `og-cover.png`는 그 경로에 함께 올립니다.
+   - `robots.txt`의 `Sitemap` 줄, `sitemap.xml`의 `<loc>`·`<image:loc>`
 4. Worker를 배포했다면 `index.html`의 `API_PROXY_URL`을 Worker 주소로 채웁니다.
 5. 배포 후 확인:
    - 해시 주소는 `#/lostark`, `#/mapland`, `#/maple`입니다.
